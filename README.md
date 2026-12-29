@@ -1,6 +1,6 @@
 # Claude Session Dashboard
 
-[![Latest release](https://img.shields.io/github/v/release/Beaulewis1977/claude-session-dashboard?label=version)](https://github.com/Beaulewis1977/claude-session-dashboard/releases/latest)
+[![Latest release](https://img.shields.io/github/v/release/arkansas-river-holdings/claude-session-dashboard?label=version)](https://github.com/arkansas-river-holdings/claude-session-dashboard/releases/latest)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 [![Windows 10/11](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-0078D6)](#requirements)
 
@@ -101,7 +101,7 @@ Claude desktop app needs Claude Code 2.1.285 or newer.
 
 ### Install
 
-1. Open [the latest release](https://github.com/Beaulewis1977/claude-session-dashboard/releases/latest)
+1. Open [the latest release](https://github.com/arkansas-river-holdings/claude-session-dashboard/releases/latest)
    and download `ClaudeSessionDashboard-Setup-<version>.exe`. There is also a
    `ClaudeSessionDashboard-Portable-<version>.exe` that runs without installing.
 2. Run it. The installer isn't code-signed, so SmartScreen may say "Windows protected your PC":
@@ -138,7 +138,7 @@ its default (with Undo); API keys, paired phones, backup passwords and system ch
 ### Build from source
 
 ```powershell
-git clone https://github.com/Beaulewis1977/claude-session-dashboard.git
+git clone https://github.com/arkansas-river-holdings/claude-session-dashboard.git
 cd claude-session-dashboard
 npm install
 npm run dev                  # run with hot reload
@@ -1164,7 +1164,7 @@ More: [docs/DETAILS.md → More troubleshooting](docs/DETAILS.md#more-troublesho
 ## Updating, versions and contributing
 
 **Updating.** The app never updates itself (no network calls). Check
-[Releases](https://github.com/Beaulewis1977/claude-session-dashboard/releases) and run the newer
+[Releases](https://github.com/arkansas-river-holdings/claude-session-dashboard/releases) and run the newer
 installer over the old one. Your names, tags, archive, settings, paired phones and API keys are
 kept, because they live in `%APPDATA%\ClaudeSessionDashboard\`. Your version is in Settings →
 **About**.
