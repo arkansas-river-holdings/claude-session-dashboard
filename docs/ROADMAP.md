@@ -489,7 +489,7 @@ Then the loose ends below.
 ### Codex review prompt (replace `NN`)
 
 ```
-Please do a careful READ-ONLY code review of PR #NN: https://github.com/Beaulewis1977/claude-session-dashboard/pull/NN. Don't edit files, commit, push, merge, post on GitHub, or run/trigger/add/edit GitHub Actions. You may fetch, check out the branch, npm install, and run typecheck, lint, tests and the build.
+Please do a careful READ-ONLY code review of PR #NN: https://github.com/arkansas-river-holdings/claude-session-dashboard/pull/NN. Don't edit files, commit, push, merge, post on GitHub, or run/trigger/add/edit GitHub Actions. You may fetch, check out the branch, npm install, and run typecheck, lint, tests and the build.
 
 Read CLAUDE.md and the relevant docs first. View the changes with `gh pr diff NN` or `git diff main...<branch>`.
 
